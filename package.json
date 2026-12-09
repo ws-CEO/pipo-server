@@ -1,0 +1,13 @@
+{
+  "name": "5hn800-instruction-server",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Convert <1jkk8hh{DATA}55hn> into 5HN800{DATA}",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

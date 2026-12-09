@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: 5hn800-instruction-server
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
